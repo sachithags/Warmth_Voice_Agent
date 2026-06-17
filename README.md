@@ -33,8 +33,8 @@ Python, speech_recognition, edge-tts, requests, asyncio, Ollama
 
 3. Install and start Ollama (if you haven't already):
    
-   # Download from https://ollama.com, then:
-   ollama serve
+### Download from https://ollama.com, then:
+ollama serve
 
 5. Pull the free model (only once):
      ollama pull llama3.2:3b
@@ -44,14 +44,6 @@ Python, speech_recognition, edge-tts, requests, asyncio, Ollama
    --The terminal will show "Listening..." — speak in English or Hinglish.
 
 7. To stop, say "exit" (or press Ctrl+C).
-
-## File structure
-.
-├── agent.py          # Main voice agent script
-├── requirements.txt  # Python dependencies
-├── .gitignore        # Ignored files (venv, .env, mp3)
-├── .gitattributes    # Line‑ending handling
-└── README.md
 
 ## Demo
 
@@ -84,6 +76,3 @@ this project is a small step in that direction.
 
 - Add real‑time streaming so answers start playing faster
 - Containerise and deploy on HuggingFace Spaces
-
-
-This README tells a clear story, shows your technical choices, and highlights the unique value—exactly what recruiters look for. Just copy it, replace the file on GitHub, and commit.
